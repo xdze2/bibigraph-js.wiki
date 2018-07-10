@@ -17,3 +17,10 @@
 ## Reading
 - https://www.crossref.org/blog/using-the-crossref-rest-api.-part-5-with-opencitations/
 - https://en.wikipedia.org/wiki/Bibliographic_coupling
+
+## to look at
+- http://scholar.eigenfactor.org/about
+- http://adsabs.github.io/help/actions/visualize
+- http://cluster.cis.drexel.edu/~cchen/citespace/
+- http://signsat40.signsjournal.org/cocitation/interactive/
+- https://scholarlykitchen.sspnet.org/2016/09/26/visualizing-citation-cartels/
