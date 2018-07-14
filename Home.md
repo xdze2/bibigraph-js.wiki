@@ -8,13 +8,16 @@ Directed graph layout for JavaScript
 
 ## to do list
 - algo graph reduction
-- persistent graph spec, and graphObj
-- selection maxn instead of topn 
-- input doi parsing
-- ref. list
+- selection maxn instead of topn
+- build store citedby -> show known citation
+- ref. list clean
 - clean zoom bound
- 
-[x] css layout
+- color on journal, authors grps
+- import from a bibtex
+- [x] input doi parsing
+- [x] persistent graph spec, and graphObj
+- [x] css layout
+- [x] input doi parsing
 - metadata class: type? 
 - metadataView + refView:  
    - doi in store: in or not in graph
