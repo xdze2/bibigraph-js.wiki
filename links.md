@@ -17,6 +17,7 @@
 ## Reading
 - https://www.crossref.org/blog/using-the-crossref-rest-api.-part-5-with-opencitations/
 - https://en.wikipedia.org/wiki/Bibliographic_coupling
+- https://www.reddit.com/r/askscience/comments/gjisn/looking_for_a_citation_web_visualization_tool_or/
 
 ## to look at
 - http://scholar.eigenfactor.org/about
