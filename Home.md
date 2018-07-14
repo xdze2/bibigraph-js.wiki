@@ -7,10 +7,15 @@ A hack to put Graphviz on the web. http://viz-js.com
 Directed graph layout for JavaScript
 
 ## to do list
-
-- css layout
-- metadata class  
-   - key
+- algo graph reduction
+- persistent graph spec, and graphObj
+- selection maxn instead of topn 
+- input doi parsing
+- ref. list
+- clean zoom bound
+ 
+[x] css layout
+- metadata class: type? 
 - metadataView + refView:  
    - doi in store: in or not in graph
    - doi but not in store: in or not in graph
