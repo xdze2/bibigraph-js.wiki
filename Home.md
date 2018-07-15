@@ -7,13 +7,14 @@ A hack to put Graphviz on the web. http://viz-js.com
 Directed graph layout for JavaScript
 
 ## to do list
-- algo graph reduction
+- option to not draw secondary
 - selection maxn instead of topn
 - build store citedby -> show known citation
 - ref. list clean
 - clean zoom bound
 - color on journal, authors grps
 - import from a bibtex
+- [x] algo graph reduction
 - [x] input doi parsing
 - [x] persistent graph spec, and graphObj
 - [x] css layout
