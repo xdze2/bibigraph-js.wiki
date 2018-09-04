@@ -13,6 +13,7 @@
 
 ## Other project
 - http://www.citnetexplorer.nl/features
+- see https://proto-knowledge.blogspot.com/2015/02/tools-to-visualize-connections-between.html
 
 ## Reading
 - https://www.crossref.org/blog/using-the-crossref-rest-api.-part-5-with-opencitations/
