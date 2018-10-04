@@ -1,7 +1,9 @@
 # to do 
 
 - Import reference data: bulk doi parsing from copy/paste input field
-- edit individual ref info 
+    - search if doi, if not append (field: doi, source)
+    - edit individual ref info 
+    - save/import globalstore... big json
 
 - automatic explorer
 - resolve identical key
